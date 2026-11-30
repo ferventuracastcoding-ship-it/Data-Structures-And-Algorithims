@@ -1,51 +1,27 @@
-// ==========================================
-// 4. CIRCULAR LINKED LIST
-// ==========================================
-// Circular Node
 class CircularNode {
     constructor(value) {
-     // this.value = value;
-     // this.next = null;
         this.value = value;
         this.next = null;
     }
 }
-// Circular Linked List
 class CircularLinkedList {
     constructor() {
-      // this.head = null;
-      // this.tail = null;
         this.head = null;
         this.tail = null;
     }
-
-    // Add a node. Append with a value parameter
     append(value) {
         const node = new CircularNode(value);
-        // this.head === null
-        // this.head = node;
-        // this.tail = node;
         if (this.head === null) {
             this.head = node;
             this.tail = node;
-
-            // The only node points to itself.
-            // node.next = this.head
             node.next = this.head;
-
             return;
         }
-        // node.next = this.head,
-        // this.tail.next = node
-        // this.tail = node
-        // Add after the current tail.
         node.next = this.head;
         this.tail.next = node;
         this.tail = node;
     }
-
     // Display exactly one complete cycle.
-    // this.head === null
     display() {
         if (this.head === null) {
             console.log("List is empty.");
