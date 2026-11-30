@@ -16,7 +16,6 @@ class LinkedList {
             return;
         }
         let current = this.head;
-
         while (current.next !== null) {
             current = current.next;
         }
@@ -36,11 +35,8 @@ class LinkedList {
     // Search for a value
     // ======================================
     find(value) {
-
         let current = this.head;
-
         while (current !== null) {
-
             if (current.value === value) {
                 return current;
             }
