@@ -21,14 +21,11 @@ class HashTable {
     get(key) {
         // const index = this.hsh(key);
         const index = this.hash(key);
-
         const bucket = this.table[index];
-
         if (!bucket) {
           // return undefined;
             return undefined;
         }
-
         for (const [storedKey, value] of bucket) {
             if (storedKey === key) {
               // return value;
@@ -38,12 +35,10 @@ class HashTable {
      // return undefined;
         return undefined;
     }
-
     has(key) {
         // return this.get(key) !== undefined;
         return this.get(key) !== undefined;
     }
-
     delete(key) {
       // const index = this.hash(key);
         const index = this.hash(key);
