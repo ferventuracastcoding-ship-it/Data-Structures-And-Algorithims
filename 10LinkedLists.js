@@ -1,42 +1,25 @@
-// ==========================================
-// LINKED LIST - 10 FUNCTIONS
-// SATURN SPACE STATION NETWORK
-// ==========================================
-// 1. NODE
-// ==========================================
 class Node {
     constructor(value) {
         this.value = value;
         this.next = null;
     }
 }
-// ==========================================
-// 2. LINKED LIST
-// ==========================================
 class LinkedList {
-
     constructor() {
         this.head = null;
     }
-    // ======================================
-    // FUNCTION 1: APPEND
-    // Add a node to the end
-    // ======================================
+    // FUNCTION 1: APPEND Add a node to the end
     append(value) {
-
         const newNode = new Node(value);
-
         if (this.head === null) {
             this.head = newNode;
             return;
         }
-
         let current = this.head;
 
         while (current.next !== null) {
             current = current.next;
         }
-
         current.next = newNode;
     }
     // ======================================
@@ -44,11 +27,8 @@ class LinkedList {
     // Add a node to the beginning
     // ======================================
     prepend(value) {
-
         const newNode = new Node(value);
-
         newNode.next = this.head;
-
         this.head = newNode;
     }
     // ======================================
