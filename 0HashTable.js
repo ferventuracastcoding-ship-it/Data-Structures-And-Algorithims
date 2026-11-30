@@ -1,37 +1,23 @@
 class HashTable {
     constructor(size = 10) {
-      // this.table = new Array(size)
-      // this.size = size;
         this.table = new Array(size);
         this.size = size;
     }
-
     // Convert a key into an array index
-  // hash(key)
-  // let total = 0;
     hash(key) {
-      // let total = 0;
         let total = 0;
-
         for (let i = 0; i < key.length; i++) {
             total += key.charCodeAt(i);
         }
-
         return total % this.size;
     }
-// set(key, value)
-// const index = this.hash(key);
     set(key, value) {
         const index = this.hash(key);
-
         if (!this.table[index]) {
-            // this.table[index] = [];
             this.table[index] = [];
         }
-     // this.table[index].push([key,value]):
         this.table[index].push([key, value]);
     }
-
     get(key) {
         // const index = this.hsh(key);
         const index = this.hash(key);
