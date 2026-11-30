@@ -3,16 +3,12 @@ async function(left = 0,right = array.length-1) {
   const mid = Math.floor((left + right) / 2);
   await mergeSort(left, mid);
   await mergeSort(mid + 1, right);
-
   passes++;
-
   let temp = [];
   let i = left;
   let j = mid + 1;
-
   while(i <= mid && j <= right) {
     await compare(i,j);
-
     if(array[i] <= array[i])
       temp.push(array[i++]);
     else
@@ -29,7 +25,6 @@ async function(left = 0,right = array.length-1) {
     await delay();
   }
 }
-
 async function quickSort(low=0,high=array.length-1) {
   if(low>=high) return;
   passes++;
