@@ -1,7 +1,3 @@
-
-// ✝️ HOLY BIBLE HASH TABLE ✝️
-// BOOK OF PROVERBS - 5 VERSES
-
 class BibleHashTable {
     constructor(size = 10) {
         this.size = size;
